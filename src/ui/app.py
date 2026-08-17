@@ -25,8 +25,9 @@ class AutoDigitadorApp(ctk.CTk):
 
         # Configurações da Janela Principal
         self.title("AutoDigitador Pro - Simulador de Digitação Humana")
-        self.geometry("780x720")
-        self.minsize(680, 600)
+        self.geometry("820x680")
+        self.minsize(760, 640)
+        self.configure(fg_color="#1a1a1a")
 
         # Estados e Controladores
         self.typer = HumanTyper()
@@ -268,12 +269,15 @@ class AutoDigitadorApp(ctk.CTk):
         self.minimize_on_start_chk.pack(anchor="w", pady=(6, 0))
 
         # ----------------- BARRA DE CONTROLE & STATUS -----------------
-        controls_frame = ctk.CTkFrame(self.main_container, fg_color="transparent")
+        controls_frame = ctk.CTkFrame(self.main_container, corner_radius=10)
         controls_frame.pack(fill="x", padx=16, pady=(4, 12))
 
+        controls_inner = ctk.CTkFrame(controls_frame, fg_color="transparent")
+        controls_inner.pack(fill="x", padx=12, pady=12)
+
         # Botões de Ação Principais
-        btns_row = ctk.CTkFrame(controls_frame, fg_color="transparent")
-        btns_row.pack(fill="x", pady=(0, 8))
+        btns_row = ctk.CTkFrame(controls_inner, fg_color="transparent")
+        btns_row.pack(fill="x", pady=(0, 10))
 
         self.btn_start = ctk.CTkButton(
             btns_row,
@@ -313,13 +317,13 @@ class AutoDigitadorApp(ctk.CTk):
         self.btn_stop.pack(side="right", padx=(6, 0))
 
         # Barra de Progresso
-        self.progress_bar = ctk.CTkProgressBar(controls_frame)
+        self.progress_bar = ctk.CTkProgressBar(controls_inner)
         self.progress_bar.set(0)
-        self.progress_bar.pack(fill="x", pady=(0, 4))
+        self.progress_bar.pack(fill="x", pady=(0, 8))
 
         # Status Label
         self.status_lbl = ctk.CTkLabel(
-            controls_frame,
+            controls_inner,
             text="💡 Dica: Cole o texto, clique no campo alvo em qualquer janela e pressione F8.",
             font=ctk.CTkFont(size=12),
             text_color="gray70",

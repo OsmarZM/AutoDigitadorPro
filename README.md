@@ -42,27 +42,9 @@ O **AutoDigitador Pro** foi desenvolvido para resolver esse problema de forma el
 
 ## 🖥️ Demonstração da Interface
 
-```
-+-----------------------------------------------------------------------+
-|  ⚡ AutoDigitador Pro                         [📌 Sempre no Topo]     |
-|  Preencha formulários simulando digitação humana natural              |
-+-----------------------------------------------------------------------+
-|  Texto a ser digitado:             150 caracteres • 24 palavras       |
-|  +-----------------------------------------------------------------+  |
-|  | Cole ou digite seu texto aqui com suporte total a acentos:      |  |
-|  | Ação, Café, Maçã, Quebras de linha e muito mais...             |  |
-|  +-----------------------------------------------------------------+  |
-|  [📋 Colar do Clipboard]  [🧹 Limpar]       [📝 Testar no Notepad]    |
-+-----------------------------------------------------------------------+
-|  ⚙️ Configurações:                                                    |
-|  [X] Digitação Humana Realista      Atalho Iniciar: [ F8 v ]          |
-|  Velocidade: 40 ms (~250 CPM)       Contagem: [ 3 segundos v ]        |
-+-----------------------------------------------------------------------+
-|  [ ▶ INICIAR DIGITAÇÃO (F8) ]     [ ⏸ Pausar ]     [ ⏹ PARAR (ESC) ] |
-|  [========================== Progress Bar ==========================] |
-|  💡 Dica: Clique no campo alvo e aperte F8 para começar.              |
-+-----------------------------------------------------------------------+
-```
+<div align="center">
+  <img src="assets/screenshot.png" alt="AutoDigitador Pro - Interface Principal" width="720" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+</div>
 
 ---
 
