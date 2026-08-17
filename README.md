@@ -40,13 +40,7 @@ O **AutoDigitador Pro** foi desenvolvido para resolver esse problema de forma el
 
 ---
 
-## 🖥️ Demonstração em Funcionamento
-
-<div align="center">
-  <img src="assets/demo.gif" alt="AutoDigitador Pro - Demonstração Animada" width="750" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-</div>
-
-<br>
+## 🖥️ Demonstração da Interface
 
 <div align="center">
   <img src="assets/screenshot.png" alt="AutoDigitador Pro - Interface Principal" width="750" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
