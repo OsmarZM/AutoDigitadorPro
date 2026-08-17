@@ -56,7 +56,7 @@ O **AutoDigitador Pro** foi desenvolvido para resolver esse problema de forma el
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/SEU_USUARIO/AutoDigitadorPro.git
+git clone https://github.com/OsmarZM/AutoDigitadorPro.git
 cd AutoDigitadorPro
 ```
 
